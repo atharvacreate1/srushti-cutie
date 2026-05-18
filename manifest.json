@@ -1,0 +1,7 @@
+{
+  "name":"Srushti Cutie 💖","short_name":"Srushti Cutie",
+  "description":"Personal nutrition tracker — Indian-first, fully offline",
+  "start_url":"./","display":"standalone",
+  "background_color":"#fdf2f8","theme_color":"#ec4899","orientation":"portrait",
+  "icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"}]
+}
